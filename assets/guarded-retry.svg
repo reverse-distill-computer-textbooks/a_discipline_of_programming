@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" role="img" aria-labelledby="title desc">
+<title id="title">Retry policy with demonic choice</title><desc id="desc">The coordinator at state zero can retry or hand off to state one. State one must finish at state two, the sole accepted exit.</desc>
+<defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6z" fill="#213760"/></marker></defs>
+<rect width="600" height="176" rx="12" fill="#f4f8ff"/>
+<g fill="white" stroke="#213760" stroke-width="2"><circle cx="94" cy="109" r="23"/><circle cx="299" cy="109" r="23"/><circle cx="506" cy="109" r="25"/><circle cx="506" cy="109" r="20"/></g>
+<g fill="none" stroke="#213760" stroke-width="2" marker-end="url(#arrow)"><path d="M78 91C28 24 156 24 109 90"/><path d="M118 109H274"/><path d="M323 109H479"/></g>
+<g fill="#162648" font-family="sans-serif" font-size="15" text-anchor="middle"><text x="94" y="113">0</text><text x="299" y="113">1</text><text x="506" y="113">2</text><text x="94" y="33">retry</text><text x="197" y="97">hand off</text><text x="402" y="97">finish</text><text x="506" y="151">accepted exit</text></g>
+</svg>

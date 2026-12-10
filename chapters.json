@@ -1,0 +1,147 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/00.md",
+    "title": "00 · Abstract away an execution’s internal steps",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · How programming notation shapes a proof",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Describe states with predicates",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Give commands meaning by working backward",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Define the semantics of guarded programs",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Proof rules for guarded choice and repetition",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Design a loop that must terminate",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Preserving the Greatest Common Divisor",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Deriving Small Programs from Their Specifications",
+    "part": "States, semantics, and derivation"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · What Bounded Nondeterminacy Rules Out",
+    "part": "Nondeterminacy, scope, arrays, and search"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Scope as a Boundary for Reasoning",
+    "part": "Nondeterminacy, scope, arrays, and search"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Arrays as Indexed State",
+    "part": "Nondeterminacy, scope, arrays, and search"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Reasoning About Linear Search",
+    "part": "Nondeterminacy, scope, arrays, and search"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Constructing the Next Lexicographic Permutation",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Three-way partitioning",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Updating ordered record streams",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Merging, intersection, and differences",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Generating a sorted closure without duplicates",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Reusing partial matches",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Searching for a sum of two squares",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Certifying the least prime divisor",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Find the most isolated locations",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Derive a minimum spanning tree",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Maintain equivalence classes under merges",
+    "part": "Algorithm design cases"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Construct the convex hull in three dimensions",
+    "part": "Larger case studies"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Partition a directed graph by mutual reachability",
+    "part": "Larger case studies"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Write manuals as contracts for implementations",
+    "part": "Design and specification"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Review design as an argument",
+    "part": "Design and specification"
+  }
+]
